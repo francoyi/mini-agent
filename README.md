@@ -10,12 +10,6 @@ mini-agent follows three core ideas:
 
 The project allows developers to inspect and edit the agent's identity, user profile, long-term memory, skills, and workspace files instead of hiding all behavior inside application code or a database.
 
-> **Project status: Beta / Local Development Prototype**
->
-> mini-agent is intended for personal learning, AI agent prototyping, and trusted local environments. It does not yet provide production-grade sandboxing, complete multi-tenant isolation, or full security hardening. Do not expose the current version directly to the public internet.
-
-![mini-agent interface](./PRD/img.png)
-
 ## Features
 
 - **AI agent chat** using an OpenAI-compatible model API
